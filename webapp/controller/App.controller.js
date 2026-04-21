@@ -6,6 +6,7 @@ sap.ui.define([
   return BaseController.extend("wvega.com.proyecto01.controller.App", {
       onInit() {
         //demo
+        //demo1
       }
   });
 });
